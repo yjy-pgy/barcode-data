@@ -1,5 +1,30 @@
 {
   "barcodes": {
+    "6976991970209": {
+      "status": "noGoods",
+      "message": "无商品",
+      "time": 1797643110666
+    },
+    "6974296421532": {
+      "status": "noGoods",
+      "message": "无商品",
+      "time": 1797643120952
+    },
+    "6973426994694": {
+      "status": "noGoods",
+      "message": "无商品",
+      "time": 1797643131685
+    },
+    "6973426994717": {
+      "status": "noGoods",
+      "message": "无商品",
+      "time": 1797643141972
+    },
+    "6943440317168": {
+      "status": "noGoods",
+      "message": "无商品",
+      "time": 1797643152157
+    },
     "69323023685471": {
       "status": "fail",
       "message": "操作超时",
@@ -39,31 +64,6 @@
       "status": "noGoods",
       "message": "无商品",
       "time": 1797737402031
-    },
-    "6976991970209": {
-      "status": "noGoods",
-      "message": "无商品",
-      "time": 1797643110666
-    },
-    "6974296421532": {
-      "status": "noGoods",
-      "message": "无商品",
-      "time": 1797643120952
-    },
-    "6973426994694": {
-      "status": "noGoods",
-      "message": "无商品",
-      "time": 1797643131685
-    },
-    "6973426994717": {
-      "status": "noGoods",
-      "message": "无商品",
-      "time": 1797643141972
-    },
-    "6943440317168": {
-      "status": "noGoods",
-      "message": "无商品",
-      "time": 1797643152157
     },
     "6902132020311": {
       "status": "success",
@@ -7716,5 +7716,5 @@
       "time": 1797834063913
     }
   },
-  "heartbeat": 1797838308119
+  "heartbeat": 1797838910413
 }
