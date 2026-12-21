@@ -1,5 +1,10 @@
 {
   "barcodes": {
+    "69120810002101": {
+      "status": "fail",
+      "message": "通道错误",
+      "time": 1797851703199
+    },
     "6976991970209": {
       "status": "noGoods",
       "message": "无商品",
@@ -7714,12 +7719,7 @@
       "status": "success",
       "message": "处理成功",
       "time": 1797834063913
-    },
-    "69120810002101": {
-      "status": "fail",
-      "message": "通道错误",
-      "time": 1797851703199
     }
   },
-  "heartbeat": 1797851895495
+  "heartbeat": 1797851962743
 }
