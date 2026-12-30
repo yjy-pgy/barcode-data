@@ -1,15 +1,5 @@
 {
   "barcodes": {
-    "6923099200721": {
-      "status": "success",
-      "message": "处理成功",
-      "time": 1798619143653
-    },
-    "6924084201266": {
-      "status": "success",
-      "message": "处理成功",
-      "time": 1798616946598
-    },
     "6978900530283": {
       "status": "noGoods",
       "message": "无商品",
@@ -29,6 +19,16 @@
       "status": "fail",
       "message": "操作超时",
       "time": 1798468355055
+    },
+    "6923099200721": {
+      "status": "success",
+      "message": "处理成功",
+      "time": 1798619143653
+    },
+    "6924084201266": {
+      "status": "success",
+      "message": "处理成功",
+      "time": 1798616946598
     },
     "6978531740587": {
       "status": "success",
@@ -8271,5 +8271,5 @@
       "time": 1798614024396
     }
   },
-  "heartbeat": 1798619160385
+  "heartbeat": 1798653568820
 }
