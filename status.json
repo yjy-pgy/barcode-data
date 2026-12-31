@@ -1,5 +1,10 @@
 {
   "barcodes": {
+    "6975577070050": {
+      "status": "fail",
+      "message": "iframe 加载超时",
+      "time": 1798684789770
+    },
     "6978900530283": {
       "status": "noGoods",
       "message": "无商品",
@@ -8364,12 +8369,7 @@
       "status": "success",
       "message": "处理成功",
       "time": 1798680967830
-    },
-    "6975577070050": {
-      "status": "fail",
-      "message": "iframe 加载超时",
-      "time": 1798684789770
     }
   },
-  "heartbeat": 1798684865705
+  "heartbeat": 1798684909125
 }
