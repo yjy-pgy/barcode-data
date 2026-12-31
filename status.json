@@ -1,5 +1,10 @@
 {
   "barcodes": {
+    "6978900530283": {
+      "status": "noGoods",
+      "message": "无商品",
+      "time": 1798610896586
+    },
     "6909717000645": {
       "status": "success",
       "message": "处理成功",
@@ -54,11 +59,6 @@
       "status": "noGoods",
       "message": "无商品",
       "time": 1798680949746
-    },
-    "6978900530283": {
-      "status": "noGoods",
-      "message": "无商品",
-      "time": 1798610896586
     },
     "69206741018241": {
       "status": "fail",
@@ -8366,5 +8366,5 @@
       "time": 1798680967830
     }
   },
-  "heartbeat": 1798683819902
+  "heartbeat": 1798684715712
 }
