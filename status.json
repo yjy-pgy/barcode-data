@@ -1,24 +1,59 @@
 {
   "barcodes": {
-    "6938751000281": {
+    "6909717000645": {
       "status": "success",
       "message": "处理成功",
-      "time": 1798683256135
+      "time": 1798683802746
     },
-    "6923099200721": {
-      "status": "success",
-      "message": "处理成功",
-      "time": 1798619143653
+    "6975483660192": {
+      "status": "noGoods",
+      "message": "无商品",
+      "time": 1798680971882
     },
-    "6940863632786": {
-      "status": "success",
-      "message": "处理成功",
-      "time": 1798680894812
+    "6978154695325": {
+      "status": "noGoods",
+      "message": "无商品",
+      "time": 1798680982206
     },
-    "6901070617898": {
-      "status": "success",
-      "message": "处理成功",
-      "time": 1798680904859
+    "6978154695332": {
+      "status": "noGoods",
+      "message": "无商品",
+      "time": 1798680992566
+    },
+    "6978154695349": {
+      "status": "noGoods",
+      "message": "无商品",
+      "time": 1798681002863
+    },
+    "6980456362560": {
+      "status": "noGoods",
+      "message": "无商品",
+      "time": 1798681013210
+    },
+    "6980456362553": {
+      "status": "noGoods",
+      "message": "无商品",
+      "time": 1798681023474
+    },
+    "6980456362546": {
+      "status": "noGoods",
+      "message": "无商品",
+      "time": 1798683802883
+    },
+    "6980137460288": {
+      "status": "noGoods",
+      "message": "无商品",
+      "time": 1798680928505
+    },
+    "69715655218561": {
+      "status": "noGoods",
+      "message": "无商品",
+      "time": 1798680939415
+    },
+    "6971565529432": {
+      "status": "noGoods",
+      "message": "无商品",
+      "time": 1798680949746
     },
     "6978900530283": {
       "status": "noGoods",
@@ -39,6 +74,26 @@
       "status": "fail",
       "message": "操作超时",
       "time": 1798468355055
+    },
+    "6938751000281": {
+      "status": "success",
+      "message": "处理成功",
+      "time": 1798683256135
+    },
+    "6923099200721": {
+      "status": "success",
+      "message": "处理成功",
+      "time": 1798619143653
+    },
+    "6940863632786": {
+      "status": "success",
+      "message": "处理成功",
+      "time": 1798680894812
+    },
+    "6901070617898": {
+      "status": "success",
+      "message": "处理成功",
+      "time": 1798680904859
     },
     "6924084201266": {
       "status": "success",
@@ -8295,25 +8350,10 @@
       "message": "处理成功",
       "time": 1798680925067
     },
-    "6980137460288": {
-      "status": "noGoods",
-      "message": "无商品",
-      "time": 1798680928505
-    },
     "6955405964430": {
       "status": "success",
       "message": "处理成功",
       "time": 1798680935931
-    },
-    "69715655218561": {
-      "status": "noGoods",
-      "message": "无商品",
-      "time": 1798680939415
-    },
-    "6971565529432": {
-      "status": "noGoods",
-      "message": "无商品",
-      "time": 1798680949746
     },
     "6907911200427": {
       "status": "success",
@@ -8324,37 +8364,7 @@
       "status": "success",
       "message": "处理成功",
       "time": 1798680967830
-    },
-    "6975483660192": {
-      "status": "noGoods",
-      "message": "无商品",
-      "time": 1798680971882
-    },
-    "6978154695325": {
-      "status": "noGoods",
-      "message": "无商品",
-      "time": 1798680982206
-    },
-    "6978154695332": {
-      "status": "noGoods",
-      "message": "无商品",
-      "time": 1798680992566
-    },
-    "6978154695349": {
-      "status": "noGoods",
-      "message": "无商品",
-      "time": 1798681002863
-    },
-    "6980456362560": {
-      "status": "noGoods",
-      "message": "无商品",
-      "time": 1798681013210
-    },
-    "6980456362553": {
-      "status": "noGoods",
-      "message": "无商品",
-      "time": 1798681023474
     }
   },
-  "heartbeat": 1798683272585
+  "heartbeat": 1798683819902
 }
